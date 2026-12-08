@@ -31,7 +31,8 @@ src_dirs = ["marp"]
 args = ["--config", ".rumdl.marp.toml"]
 
 [processor.checker.zspell]
-src_dirs = ["marp"]
+src_dirs = ["marp", "doc"]
+src_files = ["README.md"]
 
 # ─── python ──────────────────────────────────────────────────────────────────
 
